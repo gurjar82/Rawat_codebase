@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+.navbar {
+  background: #0b2c4d;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.navbar h2 {
+  color: white;
+  font-size: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #f4b400;
+}
+
+/* Mobile Menu Icon */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+  min-height: 90vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  max-width: 700px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.btn {
+  background: #f4b400;
+  color: black;
+  padding: 12px 25px;
+  width: fit-content;
+  text-decoration: none;
+  margin-top: 20px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+.section {
+  padding: 60px 20px;
+}
+
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.list {
+  line-height: 2;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+.footer {
+  background: #0b2c4d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ---------------- WHATSAPP ---------------- */
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,.3);
+  z-index: 1000;
+}
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #0b2c4d;
+    flex-direction: column;
+    display: none;
+    padding: 20px 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .hero {
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .btn {
+    margin: 20px auto 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .section h2 {
+    font-size: 22px;
+  }
+}
